@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0134-gas-station) |
 | [0152-maximum-product-subarray](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0089-gray-code) |
 | [0832-flipping-an-image](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0832-flipping-an-image) |
 ## Matrix
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0047-permutations-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0089-gray-code) |
 | [0093-restore-ip-addresses](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0093-restore-ip-addresses) |

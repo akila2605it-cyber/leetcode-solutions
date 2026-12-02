@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0134-gas-station) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0324-wiggle-sort-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0031-next-permutation](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
@@ -239,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0455-assign-cookies) |
 ## Database
 |  |
@@ -373,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

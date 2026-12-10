@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0057-insert-interval) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0832-flipping-an-image](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/2460-apply-operations-to-an-array) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0130-surrounded-regions) |

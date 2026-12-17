@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1029-two-city-scheduling](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |

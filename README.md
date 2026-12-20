@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0399-evaluate-division](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0399-evaluate-division) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0221-maximal-square) |
+| [0322-coin-change](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0322-coin-change) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0392-is-subsequence](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0399-evaluate-division) |
 | [0404-sum-of-left-leaves](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -482,4 +485,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->

@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0095-unique-binary-search-trees-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0097-interleaving-string](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0099-recover-binary-search-tree](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
@@ -304,11 +306,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0099-recover-binary-search-tree](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0099-recover-binary-search-tree](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
@@ -386,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0089-gray-code) |
 | [0093-restore-ip-addresses](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0093-restore-ip-addresses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/akila2605it-cyber/leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 ## Union-Find
 |  |
 | ------- |
